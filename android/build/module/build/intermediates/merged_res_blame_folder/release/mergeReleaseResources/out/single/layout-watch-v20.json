@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "ti.android.metrics.module-release-46:/layout-watch-v20/abc_alert_dialog_button_bar_material.xml",
+        "source": "ti.android.metrics.module-appcompat-1.7.0-33:/layout-watch-v20/abc_alert_dialog_button_bar_material.xml"
+    },
+    {
+        "merged": "ti.android.metrics.module-release-46:/layout-watch-v20/abc_alert_dialog_title_material.xml",
+        "source": "ti.android.metrics.module-appcompat-1.7.0-33:/layout-watch-v20/abc_alert_dialog_title_material.xml"
+    }
+]

@@ -1,0 +1,2 @@
+rootProject.name = 'ti.android.metrics'
+include ':module'
